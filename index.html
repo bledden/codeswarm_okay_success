@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  />
+  <meta
+    name="description"
+    content="CODE SWARM - Upload your code or describe your idea. A clean, fast landing experience."
+  />
+  <title>Code Swarm</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="title-section">
+      <h1 data-testid="title">CODE SWARM</h1>
+    </header>
+
+    <section class="actions" aria-label="Primary actions">
+      <button
+        id="file-upload-btn"
+        class="btn btn--blue"
+        type="button"
+        aria-controls="file-input"
+        data-testid="file-upload-btn"
+      >
+        Upload Code
+      </button>
+
+      <input
+        id="file-input"
+        type="file"
+        hidden
+        multiple
+        aria-hidden="true"
+        data-testid="file-input"
+        accept=".js,.ts,.tsx,.jsx,.py,.java,.go,.rs,.rb,.php,.cs,.cpp,.c,.json,.yaml,.yml,.md,.html,.css,.scss,.svg,.xml,.txt"
+      />
+
+      <button
+        id="text-prompt-btn"
+        class="btn btn--red"
+        type="button"
+        data-testid="text-prompt-btn"
+      >
+        Text Prompt
+      </button>
+    </section>
+
+    <footer class="link-section">
+      <a
+        href="github.com/bledden/codeswarm"
+        class="external-link"
+        data-testid="github-link"
+        >github.com/bledden/codeswarm</a
+      >
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
